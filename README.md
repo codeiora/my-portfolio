@@ -1,4 +1,4 @@
-# My Portfolio — Jannatul Ferdous (Dummy Data)
+# My Portfolio — Jannatul Ferdous
 
 A professional, responsive personal portfolio website built with **HTML5, CSS3 and JavaScript**.
 
@@ -26,7 +26,7 @@ Open `index.html` in any browser.
 5. Your live site will be: https://YOUR-USERNAME.github.io/my-portfolio/
 
 ## Data used
-All personal data in this version is **dummy / sample data** (name: Jannatul Ferdous, Dhaka Polytechnic Institute, jannatul.ferdous123@gmail.com, +880 1712-345678, etc.). Replace with real data before final submission if needed. The profile picture is a dummy initials circle (JF).
+The education information is real: SSC (2020) — Mukul Niketan High School, Mymensingh; HSC (2022) — Agricultural University College, Mymensingh; B.Sc. in CSE — Daffodil International University (currently studying). Other personal data (email, phone, links) is still dummy. The profile picture is a dummy initials circle (JF).
 
 ## Submission checklist
 - [ ] GitHub Repository Link
