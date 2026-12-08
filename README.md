@@ -3,7 +3,7 @@
 A professional, responsive personal portfolio website built with **HTML5, CSS3 and JavaScript**.
 
 ## Sections
-Home, About Me, Skills (with progress bars), Projects (3 projects), Education, Contact (with form)
+Home, About Me, Skills (with progress bars), Projects (3 projects), Contact (with form)
 
 ## File Structure
 ```
@@ -26,7 +26,7 @@ Open `index.html` in any browser.
 5. Your live site will be: https://YOUR-USERNAME.github.io/my-portfolio/
 
 ## Data used
-The education information is real: SSC (2020) — Mukul Niketan High School, Mymensingh; HSC (2022) — Agricultural University College, Mymensingh; B.Sc. in CSE — Daffodil International University (currently studying). Other personal data (email, phone, links) is still dummy. The profile picture is a cartoon girl-developer illustration provided by Jannatul (images/profile.png), replacing the earlier dummy initials circle.
+The Education section was removed from the site at Jannatul's request on 2026-12-08. Other personal data (email, phone, links) is still dummy. The profile picture is a cartoon girl-developer illustration provided by Jannatul (images/profile.png), replacing the earlier dummy initials circle.
 
 ## Submission checklist
 - [ ] GitHub Repository Link
