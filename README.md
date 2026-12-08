@@ -11,7 +11,7 @@ my-portfolio/
 ├── index.html
 ├── css/style.css
 ├── js/script.js
-├── images/        (add your profile.jpg here)
+├── images/        (profile.png — cartoon developer illustration)
 └── README.md
 ```
 
@@ -26,7 +26,7 @@ Open `index.html` in any browser.
 5. Your live site will be: https://YOUR-USERNAME.github.io/my-portfolio/
 
 ## Data used
-The education information is real: SSC (2020) — Mukul Niketan High School, Mymensingh; HSC (2022) — Agricultural University College, Mymensingh; B.Sc. in CSE — Daffodil International University (currently studying). Other personal data (email, phone, links) is still dummy. The profile picture is a dummy initials circle (JF).
+The education information is real: SSC (2020) — Mukul Niketan High School, Mymensingh; HSC (2022) — Agricultural University College, Mymensingh; B.Sc. in CSE — Daffodil International University (currently studying). Other personal data (email, phone, links) is still dummy. The profile picture is a cartoon girl-developer illustration provided by Jannatul (images/profile.png), replacing the earlier dummy initials circle.
 
 ## Submission checklist
 - [ ] GitHub Repository Link
